@@ -1,4 +1,4 @@
-/* app.js — 交互逻辑：代码逐行讲解弹层、灯箱、7 个交互演示组件
+/* app.js — 交互逻辑：代码逐行讲解弹层、灯箱、10 个交互组件（页面挂载 6 个）
    零依赖、离线可用；数据以 <script type="application/json"> 内联在页面里 */
 (function () {
   "use strict";
