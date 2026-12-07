@@ -199,7 +199,7 @@
           d.by_industry.map(function (r2) {
             return "<tr><td>" + r2.ind + "</td><td>" + r2.n + "</td><td>" + fmt(r2.inv_mean, 3) +
               "</td><td>" + fmt(r2.inv_sd, 3) + "</td><td>" + fmt(r2.cf_mean, 3) + "</td><td>" + fmt(r2.cf_sd, 3) + "</td></tr>";
-          }).join("") + "</table><p class='res-note'>篇幅所限仅展示观测数最多的 8 个行业（书中同例）。</p>";
+          }).join("") + "</table><p class='res-note'>篇幅所限仅展示观测数最多的 8 个行业。</p>";
       }
     }
     tabs.forEach(function (t) {
