@@ -125,6 +125,17 @@ h3.sub {
 .vars td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
 .vars td:last-child { color: var(--ink-2); }
 
+/* 宽结果表（热力图、回归表等）：容器内横向滚动，防止在窄屏撑破整页布局。
+   无条件生效（桌面无视觉差异），避免"视口被撑宽→窄屏样式失效"的死锁 */
+table.res { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* 手机端：数据卡变量表第一列允许换行，避免长变量名挤爆布局 */
+@media (max-width: 640px) {
+  .vars td:first-child { white-space: normal; }
+  .vars td { overflow-wrap: break-word; }
+}
+
+
 .dl-btn {
   display: inline-flex; align-items: center; gap: .35rem; margin-top: .5rem;
   border: 1px solid rgba(9,105,218,.35); color: var(--navy); background: var(--navy-soft);

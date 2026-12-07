@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>2.8.3 断点回归（RDD）</title>
-<link rel="stylesheet" href="../../assets/style.css?v=97628ad4">
+<link rel="stylesheet" href="../../assets/style.css?v=b98e0994">
 </head>
 <body>
 <header class="topbar"><div class="in">
@@ -29,7 +29,7 @@
 <h2 class="sec">结果与图示</h2>
 
 <section class="widget" data-w="rdd">
-<div class="w-head"><div class="t">带宽选择与断点效应</div><div class="d">1390 个选举观测。拖动滑块改变带宽（5-40 个百分点），程序在断点 0 两侧分别拟合局部线性线（绿色为左侧、橙色为右侧），并给出断点处的效应估计。带宽越小噪声越大，越大两侧污染越重。（本演示采用局部线性最小二乘；rdrobust 还包含偏差校正与稳健推断。）</div></div>
+<div class="w-head"><div class="t">带宽选择与断点效应</div><div class="d">1390 个选举观测。拖动滑块改变带宽（5-40 个百分点），程序在断点 0 两侧分别拟合局部线性线（绿色为左侧、橙色为右侧），并给出断点处的效应估计。带宽越小样本越少，估计量的方差可能变大；带宽越大，处理效应可能受其他因素影响而有偏。（本演示采用局部线性最小二乘；rdrobust 还包含偏差校正与稳健推断。）</div></div>
 <div class="w-body">
 <div class="w-ctl"><label>带宽 h（个百分点）</label>
 <input type="range" min="5" max="40" step="1" value="15"><span class="val">15</span></div>

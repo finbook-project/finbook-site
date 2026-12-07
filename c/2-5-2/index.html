@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>2.5.2 控制变量的选取</title>
-<link rel="stylesheet" href="../../assets/style.css?v=97628ad4">
+<link rel="stylesheet" href="../../assets/style.css?v=b98e0994">
 </head>
 <body>
 <header class="topbar"><div class="in">
@@ -21,7 +21,7 @@
 <ul class="learn"><li>控制变量的选取依据：经济理论与参考文献</li><li>reg 与 reghdfe noabsorb 在不控制固定效应时完全等价</li><li>坏控制变量（bad controls）的概念</li></ul></div>
 
 <h2 class="sec">用到哪些数据</h2>
-<div class="data-card"><div class="fn">公司金融数据例5.dta</div><div class="fd">公司金融数据例5，50053 条公司-年度观测（2000-2022）</div><table class="vars"><tr><td>TobinQ（投资机会）</td><td>投资理论的经典控制变量</td><tr><td>企业性质/公司规模/资产负债率</td><td>产权、规模与杠杆</td></table><a class="dl-btn" href="../../assets/data/公司金融数据例5.dta" download>⬇ 公司金融数据例5.dta</a></div>
+<div class="data-card"><div class="fn">公司金融数据例5.dta</div><div class="fd">公司金融数据例5，50053 条公司-年度观测（2000-2022）</div><table class="vars"><tr><td>TobinQ（投资机会）</td><td>投资理论的经典控制变量</td><tr><td>企业性质 / 公司规模 / 资产负债率</td><td>产权、规模与杠杆</td></table><a class="dl-btn" href="../../assets/data/公司金融数据例5.dta" download>⬇ 公司金融数据例5.dta</a></div>
 
 <h2 class="sec">代码</h2>
 <div class="block"><div class="block-h"><span class="bno">1</span>控制变量的选取</div><div class="code"><div class="ln"><span class="no">1</span><code><span class="k">clear</span></code></div><div class="ln"><span class="no">2</span><code><span class="k">cd</span> 公司金融数据例5.dta的路径位置</code></div><div class="ln"><span class="no">3</span><code><span class="k">use</span> 公司金融数据例5.dta</code></div><div class="ln has-note" data-b="b1" data-i="3" data-raw="reg 公司投资 现金流 TobinQ 企业性质 公司规模 资产负债率"><span class="no">4</span><code><span class="k">reg</span> 公司投资 现金流 TobinQ 企业性质 公司规模 资产负债率</code></div><div class="ln has-note" data-b="b1" data-i="4" data-raw="reghdfe 公司投资 现金流 TobinQ 企业性质 公司规模 资产负债率, noabsorb"><span class="no">5</span><code><span class="k">reghdfe</span> 公司投资 现金流 TobinQ 企业性质 公司规模 资产负债率, <span class="o">noabsorb</span></code></div></div><details class="deep"><summary>深度解读</summary><div class="body">控制变量的选取应以经济理论和参考文献为依据，而不是反复尝试后保留显著的变量。在核心解释变量之后才被决定的变量（例如因果链条上的中间变量）进入回归后会吸收真实效应，不应作为控制变量。</div></details></div>
