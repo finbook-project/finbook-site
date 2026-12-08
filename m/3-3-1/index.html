@@ -18,7 +18,7 @@
 <div class="card">
 <p style="font-size:.92rem">VAR 把系统中每个变量对其自身与其他全部变量的滞后项回归，不依赖外生的解释变量设定，是宏观金融中最常用的多元时间序列模型。完整流程包括滞后阶数选择、VAR 估计、脉冲响应与方差分解，用 Christiano 等（2005）的四变量示例。</p>
 <div class="muted" style="margin:.5rem 0 .1rem">本节内容包括：</div>
-<ul class="learn"><li>VAR 的估计操作与滞后阶数选择（：AIC 与 SC 在滞后 3 期同时最小）</li><li>脉冲响应函数：Cholesky 正交化与变量顺序</li><li>方差分解的阅读</li></ul></div>
+<ul class="learn"><li>VAR 的估计操作与滞后阶数选择：AIC 与 SC 在滞后 3 期同时最小</li><li>脉冲响应函数：Cholesky 正交化与变量顺序</li><li>方差分解的阅读</li></ul></div>
 
 <h2 class="sec">用到哪些数据</h2>
 <div class="data-card"><div class="fn">var.wf1 与 myirf1.irf</div><div class="fd">VAR 的 EViews 工作文件与配套脉冲响应文件（Christiano 等 2005 的指标与数据：美国联邦基准利率、实际 GDP、实际消费支出与实际投资的季度数据，1955-2022 年，源于 Wind 数据库；irf 文件需与 wf1 一起使用）</div><table class="vars"><tr><td>dr / dy / dc / di</td><td>在 Endogenous variables 处输入的四个变量（利率、产出、消费、投资）</td><tr><td>LOGY / LOGC / LOGI</td><td>工作文件中对数形式序列</td></table><a class="dl-btn" href="../../assets/data/var.wf1" download>⬇ var.wf1</a> <a class="dl-btn" href="../../assets/data/myirf1.irf" download>⬇ myirf1.irf</a></div>
