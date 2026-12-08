@@ -96,6 +96,11 @@ h3.sub {
 .ppt-card:hover { border-color: var(--navy); text-decoration: none; }
 .ppt-card .t { font-weight: 600; font-size: .9rem; }
 .ppt-card .d { color: var(--ink-2); font-size: .78rem; margin-top: .2rem; }
+.ppt-alt {
+  display: block; margin-top: .3rem; font-size: .78rem; color: var(--ink-2);
+  text-align: center; text-decoration: none;
+}
+.ppt-alt:hover { color: var(--navy); text-decoration: underline; }
 
 .group-h {
   color: var(--ink); font-weight: 700; font-size: .98rem;
